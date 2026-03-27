@@ -1,0 +1,48 @@
+{
+  "name": "pixel-office-web",
+  "private": true,
+  "version": "0.1.0",
+  "description": "从 Pixel Agents 提取并汉化的纯 Web 像素办公室展示版",
+  "homepage": "https://github.com/chengliang4810/pixel-office-web",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengliang4810/pixel-office-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chengliang4810/pixel-office-web/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "pixel-art",
+    "office",
+    "ai-agents",
+    "react",
+    "vite",
+    "web"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@types/pngjs": "^6.0.5",
+    "@vitejs/plugin-react": "^6.0.1",
+    "jsdom": "^27.0.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.2",
+    "vitest": "^4.0.4"
+  }
+}
